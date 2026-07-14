@@ -1,0 +1,6 @@
+streamlit
+scikit-learn
+streamlit-option-menu
+pandas
+numpy
+altair
