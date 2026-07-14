@@ -12,25 +12,25 @@ The application analyzes patient medical information and provides instant predic
 
 ## 🩺 Diabetes Prediction
 
-```markdown
+
 ![Diabetes](assets/diabetes.png)
-```
+
 
 ---
 
 ## ❤️ Heart Disease Prediction
 
-```markdown
+
 ![Heart](assets/heart.png)
-```
+
 
 ---
 
 ## 🧠 Parkinson's Disease Prediction
 
-```markdown
+
 ![Parkinson](assets/parkinsons.png)
-```
+
 
 ---
 
